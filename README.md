@@ -1,4 +1,4 @@
-# Skin Lesion Classification with a Leakage-Free, Imbalance-Aware Evaluation
+<!-- # Skin Lesion Classification with a Leakage-Free, Imbalance-Aware Evaluation
 
 Classify dermatoscopic images into **7 diagnostic categories** (akiec, bcc, bkl, df, mel, nv, vasc), and evaluate the
 way the data demands: **split by lesion, not by image**, and report **per-class recall**, not accuracy.
@@ -46,4 +46,4 @@ python train_baseline.py
 python train_cnn.py --arch efficientnet_b0 --epochs 15 --workers 2
 # 4. Metrics, confusion matrices, README tables
 python report.py results/predictions_baseline.csv results/predictions_efficientnet_b0.csv
-pytest -q                                           # 8 tests on a synthetic HAM10000-shaped dataset
+pytest -q                                           # 8 tests on a synthetic HAM10000-shaped dataset -->
